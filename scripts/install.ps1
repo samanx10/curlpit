@@ -8,7 +8,7 @@
     api-tester.exe to a per-user directory. Needs no administrator rights and does
     not change PATH; it prints the command to do that instead.
 
-    irm https://raw.githubusercontent.com/SamanPandey-in/curlpit/main/scripts/install.ps1 | iex
+    irm https://raw.githubusercontent.com/samanx10/curlpit/main/scripts/install.ps1 | iex
     & ([scriptblock]::Create((irm .../install.ps1))) -Version 0.1.0
 
 .PARAMETER Version
@@ -36,7 +36,7 @@ $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 
 $Bin = 'api-tester'
-if (-not $Repo) { $Repo = if ($env:API_TESTER_REPO) { $env:API_TESTER_REPO } else { 'SamanPandey-in/curlpit' } }
+if (-not $Repo) { $Repo = if ($env:API_TESTER_REPO) { $env:API_TESTER_REPO } else { 'samanx10/curlpit' } }
 if (-not $InstallDir) {
     $InstallDir = if ($env:API_TESTER_INSTALL_DIR) { $env:API_TESTER_INSTALL_DIR }
                   else { Join-Path $env:LOCALAPPDATA "Programs\$Bin\bin" }

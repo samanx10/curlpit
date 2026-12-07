@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Install api-tester on macOS or Linux from a GitHub release.
 #
-#   curl -fsSL https://raw.githubusercontent.com/SamanPandey-in/curlpit/main/scripts/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/samanx10/curlpit/main/scripts/install.sh | bash
 #   curl -fsSL .../install.sh | bash -s -- --version 0.1.0
 #
 # What it does, and nothing more:
@@ -13,7 +13,7 @@
 set -euo pipefail
 
 BIN="api-tester"
-REPO="${API_TESTER_REPO:-SamanPandey-in/curlpit}"
+REPO="${API_TESTER_REPO:-samanx10/curlpit}"
 INSTALL_DIR="${API_TESTER_INSTALL_DIR:-$HOME/.local/bin}"
 VERSION=""
 
